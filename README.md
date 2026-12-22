@@ -11,3 +11,11 @@ A 9 V, single-transistor crystal oscillator for the 7 MHz band. The 40 × 25 mm 
 [KiCad project](01-crystal-oscillator/Crystal7.kicad_pro) · [Schematic](01-crystal-oscillator/Schematic.pdf) · [Part fit and orientation](01-crystal-oscillator/Fit.pdf) · [Milling inputs](01-crystal-oscillator/CAM/)
 
 Open the project in KiCad 10 with its standard libraries. The green board is a rendering. The shop build uses bare, single-sided FR-1. Generate toolpaths for the actual fixture, measured surface and installed cutter at the machine.
+
+## 02 · [Open Stub](02-open-stub/)
+
+A two-port microstrip notch filter for a NanoVNA sweep near 1.2 GHz. A 34 mm open branch and continuous back plane form the filter. Check the edge SMA footprint and the FR-4 handling requirements before fabrication.
+
+[![Open Stub top view](02-open-stub/Preview.png)](02-open-stub/)
+
+[KiCad project](02-open-stub/OpenStub.kicad_pro) · [Schematic](02-open-stub/Schematic.pdf) · [Full-size fit check](02-open-stub/Fit.pdf) · [Milling artwork](02-open-stub/CAM/)
