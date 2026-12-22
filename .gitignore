@@ -1,0 +1,14 @@
+.DS_Store
+*.kicad_prl
+.history/
+*-backups/
+*.lck
+*.bak
+*.kicad_pcb-bak
+*.kicad_sch-bak
+.auto*
+_autosave-*
+fp-info-cache
+*.gcode
+*.nc
+*.ngc
