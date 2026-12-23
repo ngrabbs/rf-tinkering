@@ -497,17 +497,6 @@
 		)
 		(uuid "e3cfa5ca-1704-44e4-a22a-0a1c8fc91a7f")
 	)
-	(text "Quarter-wave notch filter     /     1.2 GHz nominal     /     Rev A"
-		(at 48.26 38.1 0)
-		(effects
-			(font
-				(size 1.85 1.85)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "252ad61b-a673-40fb-8049-40162db43ee6")
-	)
 	(text "Open end"
 		(at 153.67 64.77 0)
 		(effects
@@ -518,16 +507,6 @@
 			(justify left)
 		)
 		(uuid "9eee1830-ff7f-4c37-9efd-e1579b93fa83")
-	)
-	(text "34.00 mm from junction to tip\n2.93 mm wide on front copper"
-		(at 153.67 74.93 0)
-		(effects
-			(font
-				(size 1.4 1.4)
-			)
-			(justify left)
-		)
-		(uuid "e580ad77-a9e7-413e-8eae-e4e2658bff20")
 	)
 	(text "50 Ω feed"
 		(at 101.6 93.98 0)
@@ -622,6 +601,21 @@
 		)
 		(uuid "147c7874-fd2f-44ea-9d5a-dbfe74cf3d23")
 	)
+  (text "Quarter-wave notch filter     /     1.2 GHz target     /     Rev B"
+    (at 48.26 38.1 0)
+    (effects (font (size 1.85 1.85) (bold yes)) (justify left))
+    (uuid "73b49c1c-0b33-4ea2-a84d-5b6c9e0af077")
+  )
+  (text "33.50 mm from junction to tip\n2.69 mm wide on front copper"
+    (at 153.67 74.93 0)
+    (effects (font (size 1.4 1.4)) (justify left))
+    (uuid "f966b7f3-b35a-46ea-9faf-41cc142cc167")
+  )
+  (text "Double-sided FR-1     /     0.060 in overall\n35 µm copper per face, no mask\nAssumed dielectric constant 4.5"
+    (at 48.26 57.15 0)
+    (effects (font (size 1.4 1.4)) (justify left))
+    (uuid "e9391200-72b3-4986-a14e-3c7dfed5eccb")
+  )
 	(symbol
 		(lib_id "Connector:Conn_Coaxial")
 		(at 82.55 99.06 180)

@@ -14,8 +14,8 @@ Open the project in KiCad 10 with its standard libraries. The green board is a r
 
 ## 02 · [Open Stub](02-open-stub/)
 
-A two-port microstrip notch filter for a NanoVNA sweep near 1.2 GHz. A 34 mm open branch and continuous back plane form the filter. Check the edge SMA footprint and the FR-4 handling requirements before fabrication.
+A two-port microstrip notch filter for a NanoVNA sweep near 1.2 GHz. Rev B uses 0.060 inch double-sided FR-1, a 33.5 mm open branch and a continuous back plane. Check the stock thickness and edge SMA fit before milling.
 
-[![Open Stub top view](02-open-stub/Preview.png)](02-open-stub/)
+[![Open Stub copper and predicted response](02-open-stub/Preview.png)](02-open-stub/)
 
 [KiCad project](02-open-stub/OpenStub.kicad_pro) · [Schematic](02-open-stub/Schematic.pdf) · [Full-size fit check](02-open-stub/Fit.pdf) · [Milling artwork](02-open-stub/CAM/)

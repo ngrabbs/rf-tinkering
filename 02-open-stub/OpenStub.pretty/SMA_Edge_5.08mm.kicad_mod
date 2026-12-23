@@ -2,7 +2,7 @@
   (version 20240108)
   (generator "konnect")
   (layer "F.Cu")
-  (descr "Experimental 50 ohm edge jack lands for 1.6 mm board. Origin at edge. Verify sample before cutting.")
+  (descr "Experimental edge SMA, nominal 1.6 mm jack on 1.524 mm stock. Origin at edge. Verify slot and finger fit.")
   (attr smd)
   (tags "SMA edge 5.08mm")
   (fp_line (start -5.4 -4.1) (end 11.4 -4.1) (stroke (width 0.05) (type solid)) (layer "B.CrtYd"))

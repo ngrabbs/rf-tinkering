@@ -191,7 +191,7 @@
         0.0,
         0.8,
         1.5,
-        2.93
+        2.69
       ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
@@ -292,7 +292,7 @@
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 0,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 2.93,
+        "track_width": 2.69,
         "tuning_profile": "",
         "via_diameter": 1.8,
         "via_drill": 0.8

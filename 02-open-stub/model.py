@@ -1,4 +1,5 @@
 """2D electrostatic field solve for bare microstrip, SI except grid coordinates in mm.
+Rev B assumes FR-1, Dk 4.5 for a first cut. No measured RF material data.
 Finite-volume discretization, half cross section, symmetry at x=0, distant open
 boundary approximated with zero flux. Requires numpy and scipy. Run python3 model.py.
 """
@@ -65,8 +66,8 @@ def cap(w, h, t, er, n=1, box=48):
 
 
 def calc(w, er, n=1, box=48):
-    h = 1.53
-    t = 0.035
+    t = 0.035  # nominal 1 oz foil on each face
+    h = 1.524 - 2 * t  # assume 0.060 in includes both foils
     C0 = cap(w, h, t, 1, n, box)
     C = cap(w, h, t, er, n, box)
     ee = C / C0
@@ -87,12 +88,12 @@ def transmission(f_mhz, f0, z):
 
 if __name__ == "__main__":
     print("NumPy", np.__version__, "SciPy", scipy.__version__)
-    print("Dk    mesh   box    Z0/ohm  Eeff     end/mm   34mm/MHz   33mm/MHz")
-    for er, n, box in [(4.0, 1, 48), (4.6, 1, 48), (4.3, 1, 48), (4.3, 2, 96)]:
-        z, ee, dl = calc(2.93, er, n, box)
-        f0 = notch(34, ee, dl)
+    print("Dk    mesh   box    Z0/ohm  Eeff     end/mm   33.5mm/MHz  32.5mm/MHz")
+    for er, n, box in [(4.0, 1, 48), (5.0, 1, 48), (4.5, 1, 48), (4.5, 2, 96)]:
+        z, ee, dl = calc(2.69, er, n, box)
+        f0 = notch(33.5, ee, dl)
         print(
-            f"{er}     {n}     {box}    {z:6.2f}   {ee:.4f}   {dl:.4f}    {f0:.2f}    {notch(33,ee,dl):.2f}"
+            f"{er}     {n}     {box}    {z:6.2f}   {ee:.4f}   {dl:.4f}    {f0:.2f}    {notch(32.5,ee,dl):.2f}"
         )
     print("MHz, ideal S21 in dB (no loss, launches, radiation or T discontinuity)")
     for f in range(300, 2001, 50):
